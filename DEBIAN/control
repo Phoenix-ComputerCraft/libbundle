@@ -1,0 +1,12 @@
+Package: libbundle
+Version: 0.1-1
+Section: libs
+Priority: optional
+Architecture: phoenix
+Depends: libsystem, sha2, zip
+Recommends: libcert
+Maintainer: JackMacWindows <jackmacwindowslinux@gmail.com>
+Description: Library for managing bundle applications
+ Allows execution and management of bundle-based
+ `.app` applications, including essential APIs
+ required for bundles to function.
